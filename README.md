@@ -61,9 +61,9 @@ This is an academic text classification project, not a clinical diagnosis or cri
 
 Collaborative final-year group project. Original Kaggle notebooks:
 
-- [RoBERTa — jahnavikukunuru](https://www.kaggle.com/code/jahnavikukunuru/mental-health-best-epoch-13-05-comparision)
-- [CNN — anilkumar](https://www.kaggle.com/code/chnagasowmyasri/mental-cnn-24-04)
-- [BiLSTM + GloVe — anilkumar](https://www.kaggle.com/code/chnagasowmyasri/mental-bilstm6-glove-24-04)
-- [XLNet — chnagasowmyasri](https://www.kaggle.com/code/chnagasowmyasri/mental-xlnet-24-04)
+- [RoBERTa  ](https://www.kaggle.com/code/jahnavikukunuru/mental-health-best-epoch-13-05-comparision)
+- [CNN  ](https://www.kaggle.com/code/chnagasowmyasri/mental-cnn-24-04)
+- [BiLSTM + GloVe  ](https://www.kaggle.com/code/chnagasowmyasri/mental-bilstm6-glove-24-04)
+- [XLNet ](https://www.kaggle.com/code/chnagasowmyasri/mental-xlnet-24-04)
 
 Obtain teammates' permission before public redistribution. No publication status or software license is asserted.
